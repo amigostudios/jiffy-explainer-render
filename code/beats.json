@@ -1,0 +1,145 @@
+{
+ "rate": 3.5,
+ "note": "rate = spoken words per second inside a phrase. gap = silence after the phrase. hold = a longer silence where the picture is left alone to be watched. speak = how the line is said, when digits make the written line shorter than the spoken one.",
+ "beats": [
+  {
+   "id": "p1",
+   "say": "No crash. No roadwork.",
+   "inner": 0.3,
+   "gap": 0.6,
+   "why": "two short hits, one icon each"
+  },
+  {
+   "id": "p2",
+   "say": "And whatever started it is *already gone.*",
+   "hold": 1.6,
+   "why": "the open loop; hold on the empty front of the jam long enough to read \"front of the jam / Nothing there.\""
+  },
+  {
+   "id": "p3",
+   "say": "In 2008, researchers in Japan",
+   "speak": "In two thousand eight, researchers in Japan",
+   "gap": 0.15,
+   "why": "spoken over the end of the rewind"
+  },
+  {
+   "id": "p4",
+   "say": "put *22 cars* on a circle.",
+   "speak": "put twenty-two cars on a circle",
+   "gap": 0.6,
+   "why": "the count runs under it"
+  },
+  {
+   "id": "p5",
+   "say": "One rule: drive steady.",
+   "hold": 0.9,
+   "why": "hold: watch them drive evenly before anything goes wrong"
+  },
+  {
+   "id": "p6",
+   "say": "It didn't last.",
+   "gap": 0.7,
+   "why": "a breath before the tap"
+  },
+  {
+   "id": "p7",
+   "say": "One driver taps the brakes.",
+   "gap": 0.4,
+   "why": "pulse on the orange car"
+  },
+  {
+   "id": "p8",
+   "say": "The next brakes *harder.*",
+   "gap": 0.4,
+   "why": "readout falling"
+  },
+  {
+   "id": "p9",
+   "say": "The next, *harder* still.",
+   "gap": 0.5,
+   "why": "readout falling"
+  },
+  {
+   "id": "p10",
+   "say": "Until someone *stops.*",
+   "hold": 1.4,
+   "why": "hold: 0 mph, the cluster forms"
+  },
+  {
+   "id": "p11",
+   "say": "Now watch.",
+   "gap": 0.6,
+   "why": "tells the viewer where to look"
+  },
+  {
+   "id": "p12",
+   "say": "The cars move forward.",
+   "gap": 0.7,
+   "why": "first arrow"
+  },
+  {
+   "id": "p13",
+   "say": "The jam moves *backward.*",
+   "hold": 1.6,
+   "why": "THE idea. Longest hold in the video: just watch it drift."
+  },
+  {
+   "id": "p14",
+   "say": "On a highway it rolls back",
+   "gap": 0.35,
+   "why": "the ring unrolls under it"
+  },
+  {
+   "id": "p15",
+   "say": "at roughly *10 miles an hour.*",
+   "speak": "at roughly ten miles an hour.",
+   "gap": 0.7,
+   "why": "speed tag, then your car"
+  },
+  {
+   "id": "p16",
+   "say": "Whoever started it is long gone.",
+   "hold": 0.9,
+   "why": "pays off the hook"
+  },
+  {
+   "id": "p17",
+   "say": "No reason. Just a *wave.*",
+   "inner": 0.3,
+   "hold": 1.2,
+   "why": "hold: the front of the jam reaches \"you\", and you drive off"
+  },
+  {
+   "id": "p18",
+   "say": "The fix? Leave a gap.",
+   "inner": 0.25,
+   "gap": 0.6,
+   "why": "gap bracket"
+  },
+  {
+   "id": "p19",
+   "say": "Ease off. Don't slam the brakes.",
+   "inner": 0.3,
+   "gap": 0.7,
+   "why": ""
+  },
+  {
+   "id": "p20",
+   "say": "In a 2018 test, one smooth car",
+   "speak": "In a twenty eighteen test, one smooth car",
+   "gap": 0.1,
+   "why": "the red starts to fade"
+  },
+  {
+   "id": "p21",
+   "say": "*calmed* the whole ring.",
+   "hold": 1.0,
+   "why": "hold: the ring is calm"
+  }
+ ],
+ "cta": [
+  "Now ask yours.",
+  "Jiffy Learning dot com.",
+  "Free to try."
+ ]
+}

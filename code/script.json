@@ -1,0 +1,339 @@
+{
+ "scene": "traffic",
+ "brand": "JiffyLearning",
+ "question": "Why is there traffic for no reason?",
+ "t": 57.97,
+ "speed": {
+  "jam": 3,
+  "steady": 2,
+  "tap": 2,
+  "wave": 2,
+  "fix": 7
+ },
+ "jam0": 30.0,
+ "rewindDur": 0.9,
+ "countDur": 1.3,
+ "ask": {
+  "a": 0.05,
+  "b": 1.82,
+  "text": "Why is there traffic for no reason?"
+ },
+ "cue": {
+  "type0": -0.25,
+  "type1": 1.05,
+  "enter": 2.17,
+  "land": 3.62,
+  "rewind": 9.97,
+  "count": 12.59,
+  "steady": 15.62,
+  "tap": 19.05,
+  "wave": 26.04,
+  "wave2": 29.08,
+  "unroll": 31.91,
+  "you": 34.45,
+  "gone": 35.65,
+  "reroll": 41.03,
+  "fix": 42.43,
+  "out": 51.32,
+  "no1": 4.27,
+  "no2": 5.12,
+  "head": 6.66,
+  "mph": 33.56,
+  "lowEnd": 27.18,
+  "free": 39.2
+ },
+ "phrases": [
+  {
+   "a": 4.22,
+   "b": 5.96,
+   "text": "No crash. No roadwork.",
+   "wt": [
+    4.22,
+    4.489,
+    5.171,
+    5.396
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 6.56,
+   "b": 8.37,
+   "text": "And whatever started it is *already gone.*",
+   "wt": [
+    6.557,
+    6.75,
+    7.135,
+    7.481,
+    7.635,
+    7.789,
+    8.136
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 10.42,
+   "b": 12.49,
+   "text": "In 2008, researchers in Japan",
+   "wt": [
+    10.417,
+    10.583,
+    11.496,
+    12.036,
+    12.202
+   ],
+   "hold": 0.0
+  },
+  {
+   "a": 12.49,
+   "b": 14.11,
+   "text": "put *22 cars* on a circle.",
+   "wt": [
+    12.492,
+    12.7,
+    13.239,
+    13.488,
+    13.654,
+    13.779
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 14.71,
+   "b": 16.25,
+   "text": "One rule: drive steady.",
+   "wt": [
+    14.711,
+    14.935,
+    15.616,
+    15.914
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 17.16,
+   "b": 17.95,
+   "text": "It didn't last.",
+   "wt": [
+    17.155,
+    17.343,
+    17.672
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 18.65,
+   "b": 20.12,
+   "text": "One driver taps the brakes.",
+   "wt": [
+    18.654,
+    18.884,
+    19.251,
+    19.527,
+    19.757
+   ],
+   "hold": 0.12
+  },
+  {
+   "a": 20.38,
+   "b": 21.46,
+   "text": "The next brakes *harder.*",
+   "wt": [
+    20.385,
+    20.583,
+    20.821,
+    21.139
+   ],
+   "hold": 0.12
+  },
+  {
+   "a": 21.72,
+   "b": 23.2,
+   "text": "The next, *harder* still.",
+   "wt": [
+    21.717,
+    21.942,
+    22.578,
+    22.912
+   ],
+   "hold": 0.19
+  },
+  {
+   "a": 23.53,
+   "b": 24.64,
+   "text": "Until someone *stops.*",
+   "wt": [
+    23.532,
+    23.868,
+    24.301
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 26.04,
+   "b": 26.68,
+   "text": "Now watch.",
+   "wt": [
+    26.037,
+    26.304
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 27.28,
+   "b": 28.38,
+   "text": "The cars move forward.",
+   "wt": [
+    27.277,
+    27.49,
+    27.745,
+    28.001
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 29.08,
+   "b": 30.31,
+   "text": "The jam moves *backward.*",
+   "wt": [
+    29.084,
+    29.312,
+    29.539,
+    29.858
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 32.11,
+   "b": 33.46,
+   "text": "On a highway it rolls back",
+   "wt": [
+    32.113,
+    32.277,
+    32.4,
+    32.768,
+    32.932,
+    33.218
+   ],
+   "hold": 0.0
+  },
+  {
+   "a": 33.46,
+   "b": 34.9,
+   "text": "at roughly *10 miles an hour.*",
+   "wt": [
+    33.464,
+    33.628,
+    33.996,
+    34.201,
+    34.488,
+    34.651
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 35.6,
+   "b": 37.26,
+   "text": "Whoever started it is long gone.",
+   "wt": [
+    35.597,
+    35.991,
+    36.386,
+    36.561,
+    36.736,
+    36.999
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 38.16,
+   "b": 39.83,
+   "text": "No reason. Just a *wave.*",
+   "wt": [
+    38.162,
+    38.351,
+    39.2,
+    39.453,
+    39.58
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 42.43,
+   "b": 43.85,
+   "text": "The fix? Leave a gap.",
+   "wt": [
+    42.433,
+    42.705,
+    43.267,
+    43.54,
+    43.656
+   ],
+   "hold": 0.4
+  },
+  {
+   "a": 44.39,
+   "b": 46.31,
+   "text": "Ease off. Don't slam the brakes.",
+   "wt": [
+    44.39,
+    44.664,
+    45.276,
+    45.525,
+    45.774,
+    45.982
+   ],
+   "hold": 0.45
+  },
+  {
+   "a": 46.94,
+   "b": 49.28,
+   "text": "In a 2018 test, one smooth car",
+   "wt": [
+    46.943,
+    47.116,
+    47.246,
+    48.025,
+    48.558,
+    48.758,
+    49.079
+   ],
+   "hold": 0.0
+  },
+  {
+   "a": 49.28,
+   "b": 50.32,
+   "text": "*calmed* the whole ring.",
+   "wt": [
+    49.28,
+    49.601,
+    49.801,
+    50.082
+   ],
+   "hold": 0.45
+  }
+ ],
+ "ctaLine": "Free to try. Your first course needs no account.",
+ "examples": [
+  "Why is the sky blue?",
+  "How do planes fly?"
+ ],
+ "ctaVoice": [
+  {
+   "a": 52.82,
+   "b": 53.67,
+   "text": "Now ask yours."
+  },
+  {
+   "a": 54.07,
+   "b": 55.23,
+   "text": "Jiffy Learning dot com."
+  },
+  {
+   "a": 55.63,
+   "b": 56.28,
+   "text": "Free to try."
+  }
+ ],
+ "exampleDur": 1.35,
+ "take": "dennis2"
+}

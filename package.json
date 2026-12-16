@@ -1,0 +1,7 @@
+{
+  "name": "jiffy-explainer-render",
+  "private": true,
+  "type": "module",
+  "description": "Code-driven explainer video: Canvas scenes stepped frame by frame and encoded with FFmpeg.",
+  "dependencies": { "puppeteer-core": "^23.0.0" }
+}
